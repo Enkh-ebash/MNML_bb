@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background:
+    radial-gradient(circle at top left, #531b93, transparent 30%),
+    radial-gradient(circle at bottom right, #00d4ff, transparent 30%),
+    #07070d;
+
+  font-family: sans-serif;
+}
+
+.glass {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.leaderboard-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px;
+
+  border-radius: 18px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(255,255,255,0.05);
+
+  transition: 0.3s;
+}
+
+.leaderboard-row:hover {
+  transform: translateY(-3px);
+  border-color: #9d4edd;
+  box-shadow: 0 0 20px rgba(157,78,221,.5);
+}
+
+.queue-btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 18px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.cyan {
+  background: linear-gradient(to right,#00d4ff,#3a86ff);
+}
+
+.purple {
+  background: linear-gradient(to right,#9d4edd,#5a189a);
+}
+
+.pink {
+  background: linear-gradient(to right,#ff006e,#8338ec);
+}
+
+.queue-btn:hover {
+  transform: scale(1.03);
+}
+
+.animate-glow {
+  animation: glow 2s infinite;
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 5px rgba(0,212,255,.3);
+  }
+
+  50% {
+    box-shadow: 0 0 25px rgba(157,78,221,.5);
+  }
+
+  100% {
+    box-shadow: 0 0 5px rgba(0,212,255,.3);
+  }
+}
